@@ -11,10 +11,3 @@ npm install
 npm start
 ```
 
-## Estrutura
-
-- `src/components`: componentes reutilizáveis e seus CSS Modules.
-- `src/pages`: páginas da aplicação e seus CSS Modules.
-- `src/assets`: imagens locais usadas nos projetos.
-- `src/tracks`: faixas de áudio locais.
-- `src/index.css`: estilos globais.
