@@ -1,0 +1,34 @@
+.hero
+{
+    margin: 0 auto;
+    max-width: 900px;
+    padding: 60px 24px;
+}
+
+.eyebrow
+{
+    font-weight: bold;
+}
+
+.content h1
+{
+    margin: 0 0 16px;
+}
+
+.description
+{
+    line-height: 1.6;
+}
+
+.actions
+{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 24px 0;
+}
+
+.link
+{
+    text-decoration: underline;
+}

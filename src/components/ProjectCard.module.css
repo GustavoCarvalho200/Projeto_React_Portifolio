@@ -1,0 +1,42 @@
+.card
+{
+    border: 1px solid #ddd;
+    margin-bottom: 16px;
+}
+
+.image
+{
+    display: block;
+    height: 150px;
+    object-fit: cover;
+    width: 100%;
+}
+.body
+{
+    padding: 16px;
+}
+
+.body h3
+{
+    margin: 8px 0;
+}
+
+.body p
+{
+    line-height: 1.5;
+}
+
+.link
+{
+    text-decoration: underline;
+}
+
+.track audio
+{
+    width: 100%;
+}
+
+.category
+{
+    font-weight: bold;
+}

@@ -1,0 +1,31 @@
+.page
+{
+    margin: 0 auto;
+    max-width: 1100px;
+    padding: 60px 24px;
+}
+
+.page h1
+{
+    margin-bottom: 8px;
+}
+
+.grid
+{
+    display: block;
+}
+
+.autoral
+{
+    margin-bottom: 16px;
+}
+
+.musicas
+{
+    margin: 12px 0;
+}
+
+.musicas audio
+{
+    width: 100%;
+}
