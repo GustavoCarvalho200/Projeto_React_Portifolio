@@ -46,11 +46,11 @@ function Projetos() {
           <div className={styles.musicas}>
             <h2>Projetos e Releituras</h2>
             <p>LAST KISS</p>
-            <audio controls src={LAST_KISS}>Seu navegador não suporta áudio.</audio>
+            <audio controls src={LAST_KISS} />
             <p>TRAP DO BOM</p>
-            <audio controls src={trapDoBom}>Seu navegador não suporta áudio.</audio>
+            <audio controls src={trapDoBom} />
             <p>TYLER</p>
-            <audio controls src={tyler}>Seu navegador não suporta áudio.</audio>
+            <audio controls src={tyler} />
           </div>
           <SocialLinks
             instagram={profile.instagram}
