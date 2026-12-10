@@ -1,6 +1,14 @@
-.footer
-{
-    border-top: 1px solid #ddd;
-    padding: 24px;
-    text-align: center;
+.footer {
+  border-top: 1px solid var(--line);
+  padding: 28px clamp(20px, 5vw, 72px) 32px;
+  color: var(--muted);
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-align: center;
+  text-transform: uppercase;
+  background: linear-gradient(180deg, rgba(255, 86, 101, 0.035), transparent);
+}
+
+.footer p {
+  margin: 0;
 }

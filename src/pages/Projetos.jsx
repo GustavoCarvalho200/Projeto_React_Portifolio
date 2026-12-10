@@ -1,13 +1,12 @@
 import setImage from '../assets/external-dj-controller-music-fest-ddara-flat-ddara.jpg'
 import remixesImg from '../assets/remixes.png'
 import producaoImg from '../assets/producao.png'
-import LAST_KISS from '../tracks/LAST_KISS.mp3'
-import trapDoBom from '../tracks/TRAPDOBOM.mp3'
-import tyler from '../tracks/tyler.mp3'
 import ProjectCard from '../components/ProjectCard'
+import AudioPlayer from '../components/AudioPlayer'
 import SocialLinks from '../components/SocialLinks'
 import profile from '../data/profile'
 import styles from './Projetos.module.css'
+import fututoProjeto from '../tracks/Fututo Projeto.mp3'
 
 function Projetos() {
   return (
@@ -34,30 +33,29 @@ function Projetos() {
           link={profile.soundcloud}
         />
 
-        <div className={styles.autoral}>
-          <ProjectCard
-            imagem={producaoImg}
-            titulo="Produção autoral"
-            categoria="Projeto autoral"
-            descricao="Faixas autorais e experimentações musicais."
-            tecnologias="Produção, Mixagem, Masterização"
-            link={profile.soundcloud}
-          />
-          <div className={styles.musicas}>
-            <h2>Projetos e Releituras</h2>
-            <p>LAST KISS</p>
-            <audio controls src={LAST_KISS} />
-            <p>TRAP DO BOM</p>
-            <audio controls src={trapDoBom} />
-            <p>TYLER</p>
-            <audio controls src={tyler} />
-          </div>
-          <SocialLinks
-            instagram={profile.instagram}
-            soundcloud={profile.soundcloud}
-            tiktok={profile.tiktok}
-          />
+        <ProjectCard
+          imagem={producaoImg}
+          titulo="Produção autoral"
+          categoria="Projeto autoral"
+          descricao="Faixas autorais e experimentações musicais."
+          tecnologias="Produção, Mixagem, Masterização"
+          link={profile.soundcloud}
+        />
+      </div>
+
+      <section className={styles.musicas}>
+        <h2>Faixa em destaque</h2>
+        <div className={styles.players}>
+          <AudioPlayer src={fututoProjeto} title="Futuro Projeto" />
         </div>
+      </section>
+
+      <div className={styles.social}>
+        <SocialLinks
+          instagram={profile.instagram}
+          soundcloud={profile.soundcloud}
+          tiktok={profile.tiktok}
+        />
       </div>
     </section>
   )

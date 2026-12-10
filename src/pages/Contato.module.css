@@ -1,11 +1,40 @@
-.page
-{
-    margin: 0 auto;
-    max-width: 760px;
-    padding: 60px 24px;
+.page {
+  width: min(900px, calc(100% - 48px));
+  min-height: 65svh;
+  margin: 0 auto;
+  padding: clamp(80px, 12vw, 150px) 0;
 }
 
-.page p
-{
-    margin-bottom: 12px;
+.page::before {
+  color: var(--accent);
+  content: "03 / GET IN TOUCH";
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+}
+
+.page h1 {
+  margin: 26px 0;
+  font-size: clamp(3.5rem, 10vw, 7rem);
+  font-weight: 850;
+  letter-spacing: -0.075em;
+  line-height: 0.88;
+  text-transform: uppercase;
+}
+
+.page p {
+  margin: 0;
+  color: var(--muted);
+  font-size: clamp(1rem, 2vw, 1.2rem);
+  line-height: 1.6;
+}
+
+.page nav {
+  margin-top: 30px;
+}
+
+@media (max-width: 560px) {
+  .page {
+    width: min(900px, calc(100% - 32px));
+  }
 }
